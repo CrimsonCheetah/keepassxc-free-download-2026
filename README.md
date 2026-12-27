@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="KeePassXC 2026 logo" width="96"></p>
 <h1 align="center">KeePassXC 2026</h1>
 <p align="center">Offline open-source password manager for Windows that keeps every credential in an encrypted KDBX4 vault</p>
+<p align="center"><b>KeePassXC 2026 2.8.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -107,6 +108,14 @@ They read the same KDBX databases. KeePassXC is a cross-platform rewrite around 
 Yes. Creating, unlocking and using the database works fully offline. Internet access is only needed for browser integration, checking for updates and any sync tool you configure yourself.
 
 </details>
+
+<details>
+<summary>Where can I download KeePassXC 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the KeePassXC 2026 2.8.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: keepassxc 2026 free download, keepassxc 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
