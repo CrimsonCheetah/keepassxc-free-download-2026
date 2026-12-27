@@ -1,6 +1,8 @@
-*.o
-*.obj
-*.exe
-build/
+bin/Debug/
 *.log
-.vs/
+*.pdb
+dist/
+*.o
+*.exe
+.cache/
+obj/
