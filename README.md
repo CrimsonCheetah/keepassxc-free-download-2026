@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_keepassxc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 KeePassXC 2026 is the 2.8 line of the community-built password manager. Version 2.8.0 landed on 21 October 2026 and is the current Windows build.
@@ -31,7 +31,7 @@ The same version closes a set of memory-safety issues: a use-after-free in the l
 ![KeePassXC unlock dialog asking for the master password of a KDBX database](screenshots/keepassxc-2026-3.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_keepassxc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -132,7 +132,7 @@ Use the download button on this page — it opens the KeePassXC 2026 2.8.0 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official KeePassXC Team release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_keepassxc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
