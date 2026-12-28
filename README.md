@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="KeePassXC 2026 logo" width="96"></p>
 <h1 align="center">KeePassXC 2026</h1>
 <p align="center">Offline open-source password manager for Windows that keeps every credential in an encrypted KDBX4 vault</p>
-<p align="center"><b>KeePassXC 2026 2.8.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>KeePassXC 2026 2.8.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2.8.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -22,17 +24,18 @@ The same version closes a set of memory-safety issues: a use-after-free in the l
 
 ## Screenshots
 
-![KeePassXC main window with the Demo Passwords database open in list view](screenshots/keepassxc_database_view.png)
+![KeePassXC main window with the Demo Passwords database open in list view](screenshots/keepassxc-2026-1.png)
 
-![KeePassXC password generator dialog with length, character classes and entropy readout](screenshots/keepassxc_password_generator.png)
+![KeePassXC password generator dialog with length, character classes and entropy readout](screenshots/keepassxc-2026-2.png)
 
-![KeePassXC unlock dialog asking for the master password of a KDBX database](screenshots/keepassxc_unlock_database.png)
+![KeePassXC unlock dialog asking for the master password of a KDBX database](screenshots/keepassxc-2026-3.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - Databases are standard KDBX4 files encrypted with AES-256 or ChaCha20 and Argon2id key derivation. One file holds the vault, so backup and sync stay in your hands.
 - The password generator creates random passwords with chosen character sets, or Diceware passphrases from built-in wordlists, and shows entropy and quality ratings.
@@ -43,7 +46,14 @@ The same version closes a set of memory-safety issues: a use-after-free in the l
 - The Qt 6 client has dark and light themes, compact and desktop modes, full-database search and remappable keyboard shortcuts.
 - Remote database synchronization and import through external tools pull vaults from a server, Git or a cloud folder and push changes back.
 
-## How it works
+## What's new in 2.8.0
+
+- **Local encrypted vault**
+- **Password and passphrase generator**
+- **Auto-Type and browser integration**
+- **TOTP and passkeys**
+
+## How to install
 
 1. Press the download button on this page and save the KeePassXC 2.8.0 installer for Windows, the x64 or the Arm64 MSI, from the landing page.
 2. Run the installer, accept the license and finish the wizard, then start KeePassXC from the Start menu.
@@ -124,6 +134,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: keepassxc 2026 · keepassxc 2026 free download · keepassxc 2026 full version · keepassxc 2026 offline installer · keepassxc 2026 windows 11 · keepassxc 2026 windows 10 · keepassxc 2026 setup · keepassxc 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
