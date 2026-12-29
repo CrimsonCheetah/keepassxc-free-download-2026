@@ -36,7 +36,6 @@ The same version closes a set of memory-safety issues: a use-after-free in the l
 
 ## Features
 
-
 - Databases are standard KDBX4 files encrypted with AES-256 or ChaCha20 and Argon2id key derivation. One file holds the vault, so backup and sync stay in your hands.
 - The password generator creates random passwords with chosen character sets, or Diceware passphrases from built-in wordlists, and shows entropy and quality ratings.
 - Auto-Type types credentials into any window, matching by window title or URL. The browser extension fills logins in Chrome, Edge, Brave, Vivaldi and Firefox.
@@ -126,7 +125,6 @@ Use the download button on this page — it opens the KeePassXC 2026 2.8.0 offli
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official KeePassXC Team release. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -134,9 +132,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_keepassxc-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: keepassxc 2026 · keepassxc 2026 free download · keepassxc 2026 full version · keepassxc 2026 offline installer · keepassxc 2026 windows 11 · keepassxc 2026 windows 10 · keepassxc 2026 setup · keepassxc 2026 x64*
 
 ## Credits
 
