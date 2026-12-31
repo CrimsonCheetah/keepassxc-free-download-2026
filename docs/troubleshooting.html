@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KeePassXC 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for KeePassXC 2026.">
+<title>KeePassXC cannot open a database or browser link fails</title>
+<meta name="description" content="Check the master password, file locks, browser socket and auto-type shortcuts before restoring from backup.">
 <link rel="canonical" href="https://crimsoncheetah.github.io/keepassxc-free-download-2026/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>KeePassXC Guide</strong></a><a href="https://github.com/CrimsonCheetah/keepassxc-free-download-2026">View on GitHub</a></nav>
 <main>
-<h1>KeePassXC 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>KeePassXC cannot open a database or browser link fails</h1>
+<p class="lead">Common checks for KeePassXC 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. KeePassXC reports it cannot open the database</h2>
+<p>Confirm the file path and that the database is not open in another program. Try the second password field option (show password). If you recently changed the password, restore the previous copy from backup — the database is encrypted, so a lost password cannot be recovered.</p>
+<h2>2. Auto-Type does not type anything in the target app</h2>
+<p>Run KeePassXC as administrator only if the target app runs elevated; Windows blocks input into higher-integrity windows. Check the Auto-Type shortcut in Settings. For apps with protected input fields the sequence may not work — copy the password instead.</p>
+<h2>3. Browser integration stops working after an update</h2>
+<p>Update the browser extension too and re-approve the browser in KeePassXC → Settings → Browser Integration. For Chromium the extension connects through the native messaging host installed by the app; a reinstall of KeePassXC reinstalls it.</p>
+<h2>4. KeePassXC is slow or freezes on unlock</h2>
+<p>Rich attachments and large histories increase load time. Run Tools → Database Maintenance to clean old entries, and move big attachments out. Network shares (WebDAV, SMB) add latency — keep the database on a local disk when possible.</p>
+<h2>5. TOTP codes show the wrong time</h2>
+<p>Windows must have the correct time and timezone. Sync the clock in Settings → Time &amp; language. TOTP is time-based; a difference of more than a minute breaks the codes.</p>
+<h2>6. A lost device or forgotten master password</h2>
+<p>There is no master reset by design. Your only ways back are a backup database you still know the password for, or a recovery key if you enabled hardware-key unlock. Keep two offline copies.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/CrimsonCheetah/keepassxc-free-download-2026">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
